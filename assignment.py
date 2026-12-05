@@ -7,11 +7,11 @@ TailPointer = -1
 NumberItems = 0
 
 def IsEmpty():
-return NumberItems == 0
+    return NumberItems == 0
 
 
 def IsFull():
-return NumberItems == 5
+    return NumberItems == 5
 
 
 # Exercise 2
