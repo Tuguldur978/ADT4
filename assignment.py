@@ -2,7 +2,7 @@
 # Do NOT use .append() or .pop() inside Enqueue() and Dequeue() - move the pointers yourself.
 
 # Exercise 1
-Queue = []
+Queue = [-1, -1, -1, -1, -1]
 HeadPointer = -1
 TailPointer = -1
 NumberItems = 0
@@ -10,13 +10,11 @@ NumberItems = 0
 
 
 def IsEmpty():
-    # Write your code here
-    pass
+return NumberItems == 0
 
 
 def IsFull():
-    # Write your code here
-    pass
+return NumberItems == 5
 
 
 # Exercise 2
