@@ -28,6 +28,10 @@ def Enqueue(Data):
         TailPointer += 1
         if TailPointer == 5:
             TailPointer = 0
+            
+    Queue[TailPointer] = Data
+    NumberItems += 1
+    return True
 
 Queue[TailPointer] = Data
     NumberItems += 1
